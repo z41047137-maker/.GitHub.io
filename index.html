@@ -143,6 +143,28 @@ body.dark-theme footer{background:#09121d;color:#9eacbd}
 body.dark-theme .floating-call{background:var(--lime);color:#152237}
 @media(max-width:600px){.theme-toggle{padding:8px 9px;font-size:11px}.nav-actions{gap:6px}.nav-actions .btn{padding:9px 9px;font-size:11px}}
 
+
+/* Mobile header fit: keep the full business name on one line and retain all text */
+@media(max-width:600px){
+  .nav{gap:5px;min-width:0}
+  .brand{flex:1 1 auto;min-width:0;gap:6px;font-size:11px;white-space:nowrap}
+  .brand .logo{width:34px;height:34px;flex:0 0 34px;border-radius:11px}
+  .brand span{min-width:0;white-space:nowrap;font-size:11px;letter-spacing:-.35px}
+  .brand small{font-size:7px;line-height:1.25;white-space:normal;max-width:100%;letter-spacing:0}
+  .nav-actions{flex:0 0 auto;gap:4px}
+  .nav-actions .theme-toggle{padding:6px 6px;font-size:9px;white-space:nowrap}
+  .nav-actions .btn{padding:6px 7px;font-size:9px;white-space:nowrap}
+  .menu{font-size:16px;padding:3px}
+}
+@media(max-width:360px){
+  .brand{gap:4px}
+  .brand .logo{width:30px;height:30px;flex-basis:30px}
+  .brand span{font-size:10px;letter-spacing:-.45px}
+  .brand small{font-size:6.5px}
+  .nav-actions .theme-toggle{font-size:8px;padding:5px 4px}
+  .nav-actions .btn{font-size:8px;padding:5px 5px}
+}
+
 </style>
 </head>
 <body>
@@ -307,52 +329,5 @@ document.getElementById('reviewForm').addEventListener('submit',function(e){
 
 document.getElementById('menu').addEventListener('click',()=>document.getElementById('nav').classList.toggle('open'));
 document.querySelectorAll('nav a').forEach(a=>a.addEventListener('click',()=>document.getElementById('nav').classList.remove('open')));
-/* اصلاح هدر موبایل بدون حذف هیچ متنی */
-@media (max-width: 600px) {
-  .nav {
-    height: auto;
-    min-height: 65px;
-    gap: 4px;
-    padding-top: 6px;
-    padding-bottom: 6px;
-  }
-
-  .brand {
-    flex: 1 1 0;
-    min-width: 0;
-    gap: 5px;
-    font-size: 10px;
-    white-space: nowrap;
-  }
-
-  .brand .logo {
-    width: 29px;
-    height: 29px;
-    flex: 0 0 29px;
-  }
-
-  .brand span {
-    font-size: 10px;
-    white-space: nowrap;
-    letter-spacing: -0.5px;
-  }
-
-  .brand small {
-    font-size: 6px;
-    line-height: 1.3;
-    white-space: normal;
-  }
-
-  .nav-actions {
-    flex: 0 0 auto;
-    gap: 3px;
-  }
-
-  .nav-actions .theme-toggle,
-  .nav-actions .btn {
-    font-size: 8px;
-    padding: 5px;
-    white-space: nowrap;
-  }
-  }</script>
+</script>
 </body></html>

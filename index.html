@@ -67,7 +67,7 @@ footer{padding:25px 0;background:#09121d;color:#9eacbd;font-size:12px}.foot{disp
 .lightbox{position:fixed;inset:0;background:#050a11ed;z-index:60;display:none;align-items:center;justify-content:center;padding:20px}.lightbox.open{display:flex}.lightbox img{max-width:min(100%,1000px);max-height:85vh;border-radius:16px;object-fit:contain}.close{position:absolute;top:20px;left:20px;background:#fff;color:#152237;border:0;border-radius:50%;width:44px;height:44px;font-size:25px;cursor:pointer}
 .floating-call{position:fixed;bottom:18px;left:18px;z-index:15;background:var(--lime);color:#152237;border-radius:50px;padding:12px 18px;font-weight:900;box-shadow:0 8px 25px #0005}
 @media(max-width:850px){nav{display:none}.menu{display:block}.nav.open{height:auto;min-height:78px;flex-wrap:wrap;padding:14px 0}.nav.open nav{display:flex;order:3;width:100%;flex-wrap:wrap;padding-bottom:8px}.hero-grid{grid-template-columns:1fr;gap:28px}.hero-visual{min-height:380px}.service-grid{grid-template-columns:repeat(2,1fr)}.about-grid{grid-template-columns:1fr}.about-image{height:300px}}
-@media(max-width:600px){.nav{height:68px}.brand{font-size:13px}.brand small{font-size:10px}.logo{width:40px;height:40px}.nav-actions .btn{padding:9px 11px;font-size:12px}.hero{padding:42px 0 55px}.hero-grid{gap:20px}h1{font-size:34px}.hero-copy{font-size:14px}.hero-visual{min-height:300px}.hero-main{right:10%;bottom:10%}.hero-label{font-size:12px;padding:10px 13px}.hero-thumb{width:40%;height:38%}.metrics{grid-template-columns:1fr;margin-top:-8px}.metric{padding:12px 15px}.metric b{font-size:16px}section{padding:55px 0}.section-top{display:block}.section-top p{font-size:13px}.gallery{grid-template-columns:1fr 1fr;gap:10px}.project-photo{height:155px}.project-info{padding:12px}.project-info h3{font-size:14px}.project-info p{font-size:11px}.project-info span{font-size:10px}.service-grid{gap:9px}.service{padding:14px;min-height:145px}.service h3{font-size:14px}.service p{font-size:11px}.about-copy h2{font-size:27px}.about-image{height:240px}.about-points{grid-template-columns:1fr}.contact-in{display:block}.contact .btn{margin-top:18px}.foot{display:block}.foot span{display:block;margin:4px 0}.floating-call{bottom:12px;left:12px;font-size:13px}}
+@media(max-width:600px){.nav{height:68px}.brand{font-size:13px}.brand small{font-size:10px}.logo{width:40px;height:40px}.nav-actions .btn{padding:9px 11px;font-size:12px}.hero{padding:42px 0 55px}.hero-grid{gap:20px}h1{font-size:34px}.hero-copy{font-size:16px;line-height:2}.hero-visual{min-height:300px}.hero-main{right:10%;bottom:10%}.hero-label{font-size:12px;padding:10px 13px}.hero-thumb{width:40%;height:38%}.metrics{grid-template-columns:1fr;margin-top:-8px}.metric{padding:12px 15px}.metric b{font-size:16px}section{padding:55px 0}.section-top{display:block}.section-top p{font-size:13px}.gallery{grid-template-columns:1fr 1fr;gap:10px}.project-photo{height:155px}.project-info{padding:12px}.project-info h3{font-size:14px}.project-info p{font-size:11px}.project-info span{font-size:10px}.service-grid{gap:9px}.service{padding:14px;min-height:145px}.service h3{font-size:14px}.service p{font-size:11px}.about-copy h2{font-size:27px}.about-image{height:240px}.about-points{grid-template-columns:1fr}.contact-in{display:block}.contact .btn{margin-top:18px}.foot{display:block}.foot span{display:block;margin:4px 0}.floating-call{bottom:12px;left:12px;font-size:13px}}
 
 /* تم نهایی سفید و زرد طلایی */
 :root{--bg:#fbfaf7;--panel:#ffffff;--panel2:#f4f1e9;--ink:#202733;--muted:#69717d;--lime:#c99a22;--line:#20273318;--white:#fff}
@@ -147,10 +147,10 @@ body.dark-theme .floating-call{background:var(--lime);color:#152237}
 /* Mobile header fit: keep the full business name on one line and retain all text */
 @media(max-width:600px){
   .nav{gap:5px;min-width:0}
-  .brand{flex:1 1 auto;min-width:0;gap:6px;font-size:11px;white-space:nowrap}
+  .brand{flex:1 1 auto;min-width:0;gap:7px;font-size:14px;white-space:nowrap}
   .brand .logo{width:34px;height:34px;flex:0 0 34px;border-radius:11px}
-  .brand span{min-width:0;white-space:nowrap;font-size:11px;letter-spacing:-.35px}
-  .brand small{font-size:7px;line-height:1.25;white-space:normal;max-width:100%;letter-spacing:0}
+  .brand span{min-width:0;white-space:nowrap;font-size:14px;letter-spacing:-.25px}
+  .brand small{font-size:9px;line-height:1.3;white-space:normal;max-width:100%;letter-spacing:0}
   .nav-actions{flex:0 0 auto;gap:4px}
   .nav-actions .theme-toggle{padding:6px 6px;font-size:9px;white-space:nowrap}
   .nav-actions .btn{padding:6px 7px;font-size:9px;white-space:nowrap}
@@ -159,8 +159,8 @@ body.dark-theme .floating-call{background:var(--lime);color:#152237}
 @media(max-width:360px){
   .brand{gap:4px}
   .brand .logo{width:30px;height:30px;flex-basis:30px}
-  .brand span{font-size:10px;letter-spacing:-.45px}
-  .brand small{font-size:6.5px}
+  .brand span{font-size:12px;letter-spacing:-.35px}
+  .brand small{font-size:8px}
   .nav-actions .theme-toggle{font-size:8px;padding:5px 4px}
   .nav-actions .btn{font-size:8px;padding:5px 5px}
 }
@@ -171,15 +171,15 @@ body.dark-theme .floating-call{background:var(--lime);color:#152237}
 <header><div class="wrap nav" id="nav">
 <a class="brand" href="#"><img class="logo" src="assets/plumbing-logo.webp" alt="تصویر تأسیسات فنی"><span>تأسیسات فنی گیشا<small>لوله‌کشی • تعمیرات • بازسازی • تعمیرات پکیج و موتورخانه • رفع نم</small></span></a>
 <nav><a href="#projects">نمونه‌کارها</a><a href="#services">خدمات</a><a href="#reviews">رضایت مشتریان</a><a href="#about">درباره مجموعه</a><a href="#contact">تماس</a></nav>
-<div class="nav-actions"><button class="theme-toggle" id="themeToggle" type="button" aria-label="فعال‌کردن حالت شب">☾ حالت شب</button><a class="btn btn-lime" href="tel:09123344299">تماس مستقیم</a><button class="menu" id="menu" aria-label="باز کردن منو">☰</button></div>
+<div class="nav-actions"><button class="theme-toggle" id="themeToggle" type="button" aria-label="فعال‌کردن حالت شب">☾ حالت شب</button><button class="menu" id="menu" aria-label="باز کردن منو">☰</button></div>
 </div></header>
 <main>
 <section class="hero"><div class="wrap hero-grid">
 <div><span class="eyebrow">خدمات فنی و ساختمانی</span><h1>از تأسیسات تا بازسازی،<br><em>کار را اصولی انجام می‌دهیم.</em></h1>
-<p class="hero-copy">لوله‌کشی و تأسیسات فنی گیشا؛ خدمات نصب و تعمیر، اجرای کارهای ساختمانی و بازسازی با تکیه بر تجربه پروژه‌های واقعی.</p>
+<p class="hero-copy">لوله‌کشی و تأسیسات فنی گیشا؛ نصب و تعمیر پکیج و موتورخانه، اجرای کارهای ساختمانی و بازسازی با تکیه بر تجربه و تخصص.</p>
 <div class="hero-actions"><a class="btn btn-lime" href="#projects">دیدن نمونه‌کارها ←</a><a class="btn btn-ghost" href="tel:09123344299">☎ تماس با مجموعه</a></div>
 <div class="trust"><span>ارتباط مستقیم</span><span>خدمات متنوع</span><span>نمونه‌کارها</span></div></div>
-<div class="hero-visual"><div class="orbit"></div><div class="hero-main"><img src="assets/project-01.jpg" alt="نمونه اجرای سقف کاذب"></div><div class="hero-label">پروژه‌های انجام‌شده<small>تصاویر واقعی از کارهای مجموعه</small></div><div class="hero-thumb"><img src="assets/project-08.jpg" alt="نمونه لوله‌کشی ساختمان"></div></div>
+<div class="hero-visual"><div class="orbit"></div><div class="hero-main"><img src="assets/project-01.jpg" alt="نمونه اجرای سقف کاذب"></div><div class="hero-label">پروژه‌های انجام‌شده<small>تصاویر کارهای مجموعه</small></div><div class="hero-thumb"><img src="assets/project-08.jpg" alt="نمونه لوله‌کشی ساختمان"></div></div>
 </div></section>
 <div class="wrap metrics"><div class="metric"><b>۰۱</b><span>تأسیسات و لوله‌کشی ساختمان</span></div><div class="metric"><b>۰۲</b><span>بازسازی و اجرای دکوراسیون</span></div><div class="metric"><b>۰۳</b><span>تماس مستقیم برای هماهنگی</span></div></div>
 <section id="projects"><div class="wrap"><div class="section-top"><div><span class="section-kicker">گالری پروژه‌ها</span><h2>نمونه‌کارها</h2></div><p>بخشی از پروژه‌های انجام‌شده در زمینه تأسیسات، لوله‌کشی و بازسازی ساختمان.</p></div>
